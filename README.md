@@ -82,4 +82,4 @@ I build deep learning models for **early disease detection** and make their deci
 
 ## <img src="assets/icons/chat.svg" width="36" align="top"> Let's connect
 
-Open to research collaborations and data/AI projects. Reach me on [LinkedIn](https://www.linkedin.com/in/enad-alrougi-5b0a45253/) or through my [website](https://ide21.github.io).
+Open to research collaborations and data/AI projects. Reach me on [LinkedIn](https://www.linkedin.com/in/enad-alruqi-5b0a45253/) or through my [website](https://enadalruqi.sa).
