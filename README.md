@@ -25,7 +25,7 @@ MSc in Data Science, BSc in Artificial Intelligence. I analyze all kinds of data
 </tr>
 <tr>
 <td width="50%" align="center"><img src="assets/icons/scan.svg" width="64"><br><img src="assets/icons/stat-early.svg" height="44" alt="97.70%"><br><b>Early-stage accuracy</b><br>Custom CNN, validated by neurologists · IEEE ICAIII 2026</td>
-<td width="50%" align="center"><img src="assets/icons/cube.svg" width="64"><br><img src="assets/icons/stat-projects.svg" height="44" alt="13"><br><b>Open-source projects</b><br>Health AI, vision, LLMs, finance and automation</td>
+<td width="50%" align="center"><img src="assets/icons/cube.svg" width="64"><br><img src="assets/icons/stat-projects-17.svg" height="44" alt="17"><br><b>Open-source projects</b><br>Health AI, vision, LLMs, finance and automation</td>
 </tr>
 <tr>
 <td width="50%" align="center"><img src="assets/icons/chat.svg" width="64"><br><img src="assets/icons/stat-followers.svg" height="44" alt="14K+"><br><b>Followers on X</b><br>Sharing data science and AI</td>
@@ -94,8 +94,10 @@ MSc in Data Science, BSc in Artificial Intelligence. I analyze all kinds of data
 
 ## <img src="assets/icons/pen.svg" width="36" align="top"> Latest articles
 
+<!-- BLOG-POST-LIST:START -->
 - [Would You Give an AI Assistant Your Bank Statement?](https://phe21.medium.com/would-you-give-an-ai-assistant-your-bank-statement-f027d133e870) · Dec 2026
 - [The New Global Race for Artificial Intelligence](https://phe21.medium.com/the-new-global-race-for-artificial-intelligence-8c5329ad4301) · Dec 2025
+<!-- BLOG-POST-LIST:END -->
 
 ## <img src="assets/icons/tools.svg" width="36" align="top"> Toolbox
 
