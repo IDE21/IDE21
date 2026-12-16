@@ -95,6 +95,7 @@ MSc in Data Science, BSc in Artificial Intelligence. I analyze all kinds of data
 ## <img src="assets/icons/pen.svg" width="36" align="top"> Latest articles
 
 <!-- BLOG-POST-LIST:START -->
+- [Your RAG Pipeline Doesn’t Need a Better Model. It Needs Better Data.](https://phe21.medium.com/your-rag-pipeline-doesnt-need-a-better-model-it-needs-better-data-6e0eade84404?source=rss-6a07775942a3------2) · Dec 2026
 - [Would You Give an AI Assistant Your Bank Statement?](https://phe21.medium.com/would-you-give-an-ai-assistant-your-bank-statement-f027d133e870?source=rss-6a07775942a3------2) · Dec 2026
 - [The New Global Race for Artificial Intelligence](https://phe21.medium.com/the-new-global-race-for-artificial-intelligence-8c5329ad4301?source=rss-6a07775942a3------2) · Dec 2025<!-- BLOG-POST-LIST:END -->
 
